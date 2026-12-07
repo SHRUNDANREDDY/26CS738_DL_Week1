@@ -1,7 +1,7 @@
 # Laboratory Exercise 1 – Teaching a Machine to Learn
 
-**Name:** Shrundan reddy Govind  
-**Registration Number:** CB.SC.P2CSE26037  
+**Name:** 
+**Registration Number:**  
 **Course:** 26CS738 – Deep Learning
 
 ## Work completed
